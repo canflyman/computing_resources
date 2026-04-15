@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.TransactionLogMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.TransactionLog">
+            <id property="logId" column="log_id" />
+            <result property="userId" column="user_id" />
+            <result property="transType" column="trans_type" />
+            <result property="transAmount" column="trans_amount" />
+            <result property="transTime" column="trans_time" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        log_id,user_id,trans_type,trans_amount,trans_time
+    </sql>
+</mapper>

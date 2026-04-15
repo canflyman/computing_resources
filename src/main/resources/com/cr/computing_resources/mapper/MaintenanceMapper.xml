@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.MaintenanceMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Maintenance">
+            <id property="maintenanceId" column="maintenance_id" />
+            <result property="requestId" column="request_id" />
+            <result property="maintenanceTime" column="maintenance_time" />
+            <result property="maintenanceResult" column="maintenance_result" />
+            <result property="maintainerId" column="maintainer_id" />
+            <result property="equipmentId" column="equipment_id" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        maintenance_id,request_id,maintenance_time,maintenance_result,maintainer_id,equipment_id
+    </sql>
+</mapper>

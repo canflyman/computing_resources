@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.InspectorMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Inspector">
+            <id property="inspectorId" column="inspector_id" />
+            <result property="inspectorPassword" column="inspector_password" />
+            <result property="inspectorName" column="inspector_name" />
+            <result property="inspectorPhone" column="inspector_phone" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        inspector_id,inspector_password,inspector_name,inspector_phone
+    </sql>
+</mapper>

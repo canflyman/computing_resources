@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.AdminMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Admin">
+            <id property="adminId" column="admin_id" />
+            <result property="adminPassword" column="admin_password" />
+            <result property="adminName" column="admin_name" />
+            <result property="adminPhone" column="admin_phone" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        admin_id,admin_password,admin_name,admin_phone
+    </sql>
+</mapper>

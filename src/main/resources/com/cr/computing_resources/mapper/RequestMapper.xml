@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.RequestMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Request">
+            <id property="requestId" column="request_id" />
+            <result property="requestCreateTime" column="request_create_time" />
+            <result property="requestUpdateTime" column="request_update_time" />
+            <result property="requestDescription" column="request_description" />
+            <result property="requestStatus" column="request_status" />
+            <result property="equipmentId" column="equipment_id" />
+            <result property="reporterId" column="reporter_id" />
+            <result property="reporterType" column="reporter_type" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        request_id,request_create_time,request_update_time,request_description,request_status,equipment_id,
+        reporter_id,reporter_type
+    </sql>
+</mapper>

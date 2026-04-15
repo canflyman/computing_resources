@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.EquipmentMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Equipment">
+            <id property="equipmentId" column="equipment_id" />
+            <result property="equipmentType" column="equipment_type" />
+            <result property="equipmentConfig" column="equipment_config" />
+            <result property="equipmentStatus" column="equipment_status" />
+            <result property="equipmentLocation" column="equipment_location" />
+            <result property="equipmentIp" column="equipment_ip" />
+            <result property="equipmentPort" column="equipment_port" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        equipment_id,equipment_type,equipment_config,equipment_status,equipment_location,equipment_ip,
+        equipment_port
+    </sql>
+</mapper>

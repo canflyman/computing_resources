@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.cr.computing_resources.mapper.ReservationMapper">
+
+    <resultMap id="BaseResultMap" type="com.cr.computing_resources.entity.Reservation">
+            <id property="reservationId" column="reservation_id" />
+            <result property="reservationCode" column="reservation_code" />
+            <result property="reservationStart" column="reservation_start" />
+            <result property="reservationEnd" column="reservation_end" />
+            <result property="reservationValid" column="reservation_valid" />
+            <result property="userId" column="user_id" />
+            <result property="equipmentId" column="equipment_id" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        reservation_id,reservation_code,reservation_start,reservation_end,reservation_valid,user_id,
+        equipment_id
+    </sql>
+</mapper>
